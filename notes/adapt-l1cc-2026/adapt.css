@@ -1,0 +1,38 @@
+/* ADAPT 專用版面，不改動其他實驗筆記文章 */
+.adapt-page-container { padding-top: 28px; padding-bottom: 80px; }
+.adapt-post-heading { max-width: 910px; margin: 0 auto 30px; }
+.adapt-kicker { margin: 0 0 12px; font-size: 12px; font-weight: 800; color: var(--accent); letter-spacing:.055em; }
+.adapt-post-heading h1 { margin: 0 0 18px; font-size: clamp(29px,4.1vw,45px); line-height:1.45; letter-spacing:-.028em; color:var(--ink); }
+.adapt-post-meta { margin:0; color: var(--muted); font-size:13px; }
+.adapt-cover { max-width:1000px; margin:0 auto 40px; overflow:hidden; background:#e5ebe5; border-radius:18px; border:1px solid var(--line); }
+.adapt-cover img { width:100%; height:auto; display:block; aspect-ratio:16/9; object-fit:cover; }
+.adapt-reading-body { max-width: 820px; margin: 0 auto; overflow-wrap:break-word; }
+.adapt-reading-body > .adapt-intro { margin: 0 0 32px; padding: 21px 24px; border-left:4px solid #7ea994; border-radius: 0 14px 14px 0; background:#e7eee7; color:#3e5548; font-size:16px; line-height:1.95; }
+.adapt-quick-toc { border:1px solid #c8d8cc; background:var(--surface); border-radius:19px; padding:24px 25px 20px; margin:0 0 62px; }
+.adapt-toc-heading { display:flex; align-items:baseline; justify-content:space-between; gap:12px; margin-bottom:15px; }
+.adapt-toc-heading strong { color:var(--ink); font-size:17px; }
+.adapt-toc-heading span { color:var(--muted); font-size:12px; }
+.adapt-toc-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:5px 24px; }
+.adapt-toc-grid a { text-decoration:none; color:#3b5748; font-size:13px; line-height:1.5; padding:10px 6px; border-bottom:1px solid #d6e1d6; display:flex; gap:11px; align-items:baseline; }
+.adapt-toc-grid a span { font-size:12px; font-weight:800; letter-spacing:.02em; color:var(--accent); flex:0 0 auto; }
+.adapt-toc-grid a:hover,.adapt-conclusion-link:hover { color:var(--accent); background:#e6eee6; }
+.adapt-conclusion-link { display:inline-block; margin-top:14px; font-size:13px; font-weight:750; color:var(--accent); text-decoration:none; padding:7px; border-radius:6px; }
+.adapt-reading-body h2 { scroll-margin-top:24px; }
+.adapt-reading-body h3 { scroll-margin-top:24px; }
+.adapt-reading-body .adapt-figure { margin:28px 0 34px; }
+.adapt-reading-body .adapt-figure img { display:block; max-width:100%; width:auto; height:auto; margin:0 auto; border-radius:12px; border:1px solid #ccdbd0; }
+.adapt-reading-body .adapt-figure figcaption { font-size:13px; line-height:1.75; text-align:center; color:#5b6f62; margin-top:11px; }
+.adapt-reading-body .adapt-figure img[src$="handbook.jpg"] { max-width:min(100%,520px); }
+.adapt-reading-body .adapt-sources { font-size:13px; background:#eef3ec; color:#627266; border-radius:9px; padding:13px 15px; line-height:1.8; margin:20px 0 24px; }
+.adapt-reading-body a:not(.adapt-top-link) { text-underline-offset:3px; }
+.adapt-reading-body .article-back { display:flex; justify-content:space-between; flex-wrap:wrap; gap:18px; }
+@media (max-width:620px) {
+  .adapt-page-container { padding-top:12px; padding-bottom:50px; }
+  .adapt-post-heading { margin-bottom:23px; }
+  .adapt-cover { border-radius:11px; margin-bottom:26px; }
+  .adapt-reading-body>.adapt-intro { font-size:15px; padding:16px 18px; margin-bottom:25px; }
+  .adapt-quick-toc { margin-bottom:42px; padding:18px 16px; }
+  .adapt-toc-grid { grid-template-columns:1fr; gap:0; }
+  .adapt-toc-heading { align-items:flex-start; flex-direction:column; gap:2px; }
+  .adapt-toc-grid a { font-size:13px; }
+}
