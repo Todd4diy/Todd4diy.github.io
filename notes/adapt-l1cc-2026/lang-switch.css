@@ -1,0 +1,13 @@
+/* ADAPT v0.3 bilingual links. Does not change other note articles. */
+.adapt-lang-switch { display:flex; flex-wrap:wrap; gap:8px; margin:10px 0 20px; }
+.adapt-lang-switch a { display:inline-block; padding:7px 13px; border:1px solid var(--line, #c8d8cc); border-radius:999px; font-size:13px; font-weight:650; color:var(--accent, #357A70); text-decoration:none; background:var(--surface, #f0f2ec); }
+.adapt-lang-switch a:hover,.adapt-lang-switch a:focus-visible { background:#e3ede6; text-decoration:underline; }
+.adapt-lang-switch a[aria-current="page"] { color:#fff; background:var(--accent,#357A70); border-color:var(--accent,#357A70); cursor:default; }
+.adapt-reading-page[lang="en"] .adapt-post-heading h1 { line-height:1.24; letter-spacing:-.025em; font-size:clamp(30px,4.1vw,46px); }
+.adapt-reading-page[lang="en"] .adapt-reading-body { line-height:1.8; }
+.adapt-reading-page[lang="en"] .adapt-quick-toc .adapt-toc-grid a { line-height:1.55; }
+.notes-entry-group { min-width:0; }
+.notes-entry-group .notes-entry { width:100%; }
+.notes-translation-row { display:flex; justify-content:flex-end; gap:10px; align-items:center; padding:9px 16px 0; font-size:13px; color:var(--muted); }
+.notes-translation-row a { color:var(--accent); font-weight:750; text-decoration:underline; text-underline-offset:3px; }
+@media (max-width:620px) { .adapt-lang-switch { margin:8px 0 17px; } .notes-translation-row { justify-content:flex-start; padding-left:9px; } }
